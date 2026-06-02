@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>
+        Profil Pengguna
+    </title>
+    <style>
+        body{
+            font-family:Arial;
+            background: #f4f4f4;
+            padding:20px;
+        }
+
+        .card{
+            max-width:700px;
+            margin:auto;
+            background:white;
+            padding:20px;
+            border-radius:10px;
+            text-align:center;
+        }
+
+        img{
+            max-width:350px;
+            margin-top:15px;
+        }
+    </style>
+
+</head>
+    <body>
+        <div class="card">
+            <h2>
+                Data Pengguna
+            </h2>
+
+            <h3>
+                ID Pengguna
+            </h3>
+
+            <p>
+                {{ user[0] }}
+            </p>
+
+            <h3>
+                Tanda Tangan
+            </h3>
+
+            <img
+                scr="/static/signatures/{{ user[1]}}"
+            >
+
+            <h3>
+                QR <Code>
+            </h3>
+
+            <img
+            src="/static/qr/{{ user[2]}}"
+            >
+        </div>
+  </body>
+</html>
+                            
